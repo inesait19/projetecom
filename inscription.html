@@ -1,0 +1,76 @@
+<!-- ===================== inscription.html ===================== -->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Inscription</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  
+</head>
+<body class="pagecnx">
+  
+  <nav id="navbar">
+     
+    <div class="nav-logo">
+    <a>Kozy</a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="histoire.html">Histoire</a></li>
+    <li><a href="produits.html">Produits</a></li>
+    <li><a href="inscription.html">Inscription</a></li>
+    <li>
+      <a  onclick="confirmerCommande()" class="nav-connexion">
+        <i class="ti ti-user"></i>
+      </a>
+    </li>
+  </ul>
+  </nav>
+  
+  <div id="modal-login" >
+  <div class="modal-box" >
+    <h2 class="modal-titre">Connexion</h2>
+    <input class="modal-input" type="email" id="login-email" placeholder="Email"><br>
+    <input class="modal-input"  type="password" id="login-password" placeholder="Mot de passe"><br>
+    <button class="modal-btn" onclick="connexionCommande()">Se connecter</button>
+    <br>
+    <p class="modal-inscription">Pas encore inscrit ? 
+      <a href="#" onclick="allerInscription()">S'inscrire</a>
+    </p>
+    <button class="modal-btn-annuler" onclick="document.getElementById('modal-login').style.display='none'">
+      Annuler
+    </button>
+  </div>
+</div>
+   
+  
+  <section class="sct">
+
+  <h2>Inscription</h2>
+  <div>
+<div class="cnxins">  
+    <input type="text" placeholder="Nom Complet" id="nomC">
+    <i class="ti ti-user"></i>
+</div>
+<div class="cnxins">
+    <input type="text" placeholder="Nom d'utilisateur" id="username">
+   <i class="ti ti-user"></i>
+</div>
+<div class="cnxins">
+
+    <input type="email" placeholder="Email" id="email">
+    <i class="ti ti-mail"></i>
+
+</div>
+<div class="cnxins">
+    <input type="password" placeholder="Mot de passe" id="password">
+    <i class="ti ti-lock"></i>
+</div>
+
+    <button class="btncnx" id="inscrire" onclick="inscrire()">S'inscrire</button>
+  </div>
+  </section>
+  <script src="main.js"></script>
+</body>
+</html>

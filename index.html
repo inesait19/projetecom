@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF_8">
+        <title>inesait</title>
+        <link rel="stylesheet" href="style.css">
+       <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+        
+    </head>
+
+<body class="pageac">
+    
+    <nav id="navbar">
+  <div class="nav-logo">
+    <a>Kozy</a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="histoire.html">Histoire</a></li>
+    <li><a href="produits.html">Produits</a></li>
+    <li><a href="inscription.html">Inscription</a></li>
+     <li>
+      <a  onclick="confirmerCommande()" class="nav-connexion">
+        <i class="ti ti-user"></i>
+      </a>
+  </ul>
+
+  </nav>
+<div id="modal-login" >
+  <div class="modal-box" >
+    <h2 class="modal-titre">Connexion</h2>
+    <input class="modal-input" type="email" id="login-email" placeholder="Email"><br>
+    <input class="modal-input"  type="password" id="login-password" placeholder="Mot de passe"><br>
+    <button class="modal-btn" onclick="connexionCommande()">Se connecter</button>
+    <br>
+    <p class="modal-inscription">Pas encore inscrit ? 
+      <a href="#" onclick="allerInscription()">S'inscrire</a>
+    </p>
+    <button class="modal-btn-annuler" onclick="document.getElementById('modal-login').style.display='none'">
+      Annuler
+    </button>
+  </div>
+</div>
+  <section class="hero">
+  
+ <div>
+ <div class="pmk">
+  <br>
+  <br>
+  <h1> Révélez votre <br> 
+  <span> éclat naturel</span></h1>
+
+  <p> Des soins pensés avec amour, formulés à partir <br> d'ingrédients naturels pour sublimer votre peau <br>au quotidien</p>
+  <div >
+    <a class="btnp" href="produits.html" > Découvrir nos produits</a>
+    <a class="btnp" href="histoire.html" > Notre histoire</a>
+    
+  
+  </div>
+ </div>
+ </div>
+  </section>
+  <section class="dsct">
+  <div class="deux">
+    <h4> NOTRE PHILOSOPHIE</h4>
+    
+    <h1> La beauté au <span>naturel</span></h1>
+    <p> Chez Kozy,nous croyons que les meilleurs soins viennentde la nature.Nos 
+      formules douces <br> et efficaces célébrent la beauté authentique de chaque peau
+    </p>
+
+  </div>
+  </section>
+  <br>
+<div class="icn">
+  <div class="iconlf">
+    <img src="imkozy/icons8-leaf-50.png">
+    <h4> 100% Naturel</h4>
+    <p> Ingrédients d'origine naturelle,sans<br>parabènes ni sulfates.</p>
+  </div>
+  <div class="iconlv">
+    <img src="imkozy/icons8-love-50.png">
+    <h4>Fait avec amour</h4>
+    <p> Chaque formule est développée avec<br>soin dans notre atelier.</p>
+  </div>
+  <div class="iconst">
+     <img src="imkozy/icons8-star-26.png">
+    <h4>Résultats visibles</h4>
+    <p> Des soins efficaces pour une peau<br>radieuse dès les premières utilisations.</p>
+  </div>
+</div>
+<hr>
+<div class="contact">
+  
+</div>
+<section class="mmb">
+ <div class="container">
+      <header>
+        <h1>Ce  Que  Disent   <span> Nos  Clients</span></h1>
+        <p>La satisfaction de nos clients est notre priorité. 
+          Découvrez leurs avis et leurs expériences avec Kozy.</p>
+      </header>
+
+      <div class="team-grid">
+        <!-- TEAM MEMBER 1 -->
+        <div class="team-card">
+          <div class="card-top">
+            <div class="profile-bg"></div>
+            <div class="profile-img">
+              <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Team Member" />
+            </div>
+            <h3>Alex Morgan</h3>
+            
+          </div>
+          <div class="card-bottom">
+            <p class="bio">
+             Franchement, très satisfait de mon achat chez Kozy. La qualité est au rendez-vous et la livraison a été rapide. Je recommande sans hésiter !
+           
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 2 -->
+        <div class="team-card">
+          <div class="card-top">
+            <div class="profile-bg"></div>
+            <div class="profile-img">
+              <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Team Member" />
+            </div>
+            <h3>Sarah Johnson</h3>
+            
+          </div>
+          <div class="card-bottom">
+            <p class="bio">
+            
+Produits conformes à la description, bon rapport qualité/prix. Juste un petit retard de livraison mais sinon tout est parfait.
+            </p>
+          
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 3 -->
+        <div class="team-card">
+          <div class="card-top">
+            <div class="profile-bg"></div>
+            <div class="profile-img">
+              <img src="https://randomuser.me/api/portraits/men/46.jpg" alt="Team Member" />
+            </div>
+            <h3>David Chen</h3>
+            
+          </div>
+          <div class="card-bottom">
+            <p class="bio">
+             
+J’ai commandé plusieurs fois et je n’ai jamais été déçu. Service client très réactif et produits vraiment top.
+            </p>
+          
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 4 -->
+        <div class="team-card">
+          <div class="card-top">
+            <div class="profile-bg"></div>
+            <div class="profile-img">
+              <img src="https://randomuser.me/api/portraits/women/65.jpg" alt="Team Member" />
+            </div>
+            <h3>Emily Wilson</h3>
+            
+          </div>
+          <div class="card-bottom">
+            <p class="bio">
+             
+Très bonne expérience globale. Le site est facile à utiliser et les produits sont bien présentés.
+            </p>
+           
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 5 -->
+        <div class="team-card">
+          <div class="card-top">
+            <div class="profile-bg"></div>
+            <div class="profile-img">
+              <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Team Member" />
+            </div>
+            <h3>Michael Torres</h3>
+            
+          </div>
+          <div class="card-bottom">
+            <p class="bio">         
+Excellent ! Produit de très bonne qualité, bien emballé et arrivé 
+en parfait état. Je recommande Kozy à 100%.
+            </p>
+           
+          </div>
+        </div>
+
+        <!-- TEAM MEMBER 6 -->
+        <div class="team-card">
+          <div class="card-top">
+            <div class="profile-bg"></div>
+            <div class="profile-img">
+              <img src="https://randomuser.me/api/portraits/women/32.jpg" alt="Team Member" />
+            </div>
+            <h3>Jennifer Lee</h3>
+          
+          </div>
+          <div class="card-bottom">
+            <p class="bio">
+              
+Bonne qualité et prix raisonnables. Je pense repasser commande bientôt.
+            </p>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+</section>
+  <footer class="footer">
+  <div class="top">
+    <div class="brand">
+      <h2>Kozy</h2>
+      <p>Des cosmétiques naturels pensés pour votre bien-être, au quotidien.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="ti ti-brand-facebook"></i>
+</a>
+        <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Contact Us</h3>
+      <ul class="contact-list">
+        <li><span>📍</span> 12 rue Didouche Mourad, 75008 Alger</li>
+        <li><span>📞</span> +213 6 23 45 67 89</li>
+        <li><span>✉️</span> hello@kozy.com</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>Liens rapides</h3>
+      <ul class="links-list">
+        <li><a href="#">Notre histoire</a></li>
+        <li><a href="#">Boutique</a></li>
+        <li><a href="#">Livraison &amp; Retours</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Kozy. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="#">Politique de confidentialité</a>
+      <a href="#">CGV</a>
+    </div>
+  </div>
+</footer>
+  
+
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

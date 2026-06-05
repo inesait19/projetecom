@@ -1,0 +1,179 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF_8">
+        <title>inesait</title>
+        <link rel="stylesheet" href="style.css">
+               <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+        <script src="main.js"></script>
+    </head>
+ 
+    
+
+<body >
+       <nav id="navbar">
+  <div class="nav-logo">
+    <a>Kozy</a>
+  </div>
+  <ul class="nav-links">
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="histoire.html">Histoire</a></li>
+    <li><a href="produits.html">Produits</a></li>
+    <li><a href="inscription.html">Inscription</a></li>
+    <li>
+      <a  onclick="confirmerCommande()" class="nav-connexion">
+        <i  class="ti ti-user"></i>
+      </a>
+    </li>
+  </ul>
+
+  </nav>
+  <div class="footer-bottom"></div>
+  <div id="modal-login" >
+  <div class="modal-box" >
+    <h2 class="modal-titre">Connexion</h2>
+    <input class="modal-input" type="email" id="login-email" placeholder="Email"><br>
+    <input class="modal-input"  type="password" id="login-password" placeholder="Mot de passe"><br>
+    <button class="modal-btn" onclick="connexionCommande()">Se connecter</button>
+    <br>
+    <p class="modal-inscription">Pas encore inscrit ? 
+      <a href="#" onclick="allerInscription()">S'inscrire</a>
+    </p>
+    <button class="modal-btn-annuler" onclick="document.getElementById('modal-login').style.display='none'">
+      Annuler
+    </button>
+  </div>
+</div>
+
+  <div class="deux">
+    <h4 >Notre Histoire</h4>
+     <h1> La beauté,</h1>
+     <h1><span>naturelement.</span></h1>
+    <p> Depuis 2020, Kozy réinvente les soins du quotidien avec des formules minimalistes,
+         <br> naturelles et profondément efficaces.
+    </p><br>
+    <img  class="imghistoire" src="imkozy/story-hero.jpg">
+
+  </div><br>
+  <br><br><br>
+  <div class="horigine">
+    <img  src="imkozy/story-atelier.jpg">
+    <div class="trois">
+      <h4 >L'ORIGINE</h4>
+       <h1>Une histoire de<br>famille</h1>
+      <p >Tout commence dans une petite cuisine de Provence,<br>
+      où Léa, notre fondatrice, cherche une alternative<br> saine aux cosmétiques industriels pour sa fille.</p>
+      <p> De ces expérimentations naissent les premières<br> formules Kozy : 
+        douces, pures, et pensées pour <br>respecter la peau autant que la planète.</p>
+    </div>
+
+  </div><br><br>
+<div >
+    <div class="deux">
+        <h3>Notre Parcours</h3>
+        <h1>Etapes Clés</h1>
+    </div>
+
+  <div class="timeline">
+
+    <div class="timeline-item">
+      <p class="timeline-year">2020</p>
+      <h2 class="timeline-title">La naissance d'un rêve</h2>
+      <p class="timeline-text">Léa formule ses premières recettes dans sa cuisine, à partir de plantes de Provence.</p>
+    </div>
+
+    <div class="timeline-item">
+      <p class="timeline-year">2022</p>
+      <h2 class="timeline-title">Première collection</h2>
+      <p class="timeline-text">Lancement officiel de Kozy avec 5 produits iconiques, fabriqués à la main.</p>
+    </div>
+
+    <div class="timeline-item">
+      <p class="timeline-year">2024</p>
+      <h2 class="timeline-title">Certification bio</h2>
+      <p class="timeline-text">Tous nos produits obtiennent la certification COSMOS Organic.</p>
+    </div>
+     <div class="timeline-item">
+      <p class="timeline-year">2026</p>
+      <h2 class="timeline-title">Une communauté qui grandit</h2>
+      <p class="timeline-text">Plus de 50 000 femmes nous font confiance au quotidien.</p>
+    </div>
+
+  </div>
+  <div class="mission">
+    <h2>"Notre mission est simple : prouver qu'une <br>
+    beauté radicalement naturelle peut être<br>
+     radicalement efficace."</h2>
+     <h4>— Léa, fondatrice</h4>
+
+  </div>
+  <div class="renc">
+    <div class="quatre">
+      <h4>Rencontre</h4>
+     <h1>Léa, l'âme de Kozy</h1>
+     <p>Formulatrice passionnée et mère de deux enfants, Léa a fait de Kozy bien plus qu'une marque
+         : un engagement quotidien pour des soins transparents, traçables et créés avec amour.
+       Chaque produit qui porte notre nom est testé, ajusté, 
+       et approuvé par ses mains avant d'arriver chez vous.</p>
+    </div>
+<img src="imkozy/story-founder.jpg">
+
+  </div>
+  <div class="deux">
+      
+    <h1>Découvrez nos rituels</h1>
+    <p >Une collection pensée pour révéler votre éclat naturel.</p><br>
+
+    <a  href="produits.html" class="btnp" >Voir La Boutique  </a>
+    
+  </div>
+
+</div><br><br>
+ <footer class="footer">
+  <div class="top">
+    <div class="brand">
+      <h2>Kozy</h2>
+      <p>Des cosmétiques naturels pensés pour votre bien-être, au quotidien.</p>
+      <div class="social-icons">
+        <a href="#" aria-label="Facebook"><i class="ti ti-brand-facebook"></i>
+</a>
+        <a href="#" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
+        <a href="#" aria-label="Twitter"><i class="ti ti-brand-twitter"></i></a>
+        <a href="#" aria-label="YouTube"><i class="ti ti-brand-youtube"></i></a>
+      </div>
+    </div>
+
+    <div class="section">
+      <h3>Contact Us</h3>
+      <ul class="contact-list">
+        <li><span>📍</span> 12 rue Didouche Mourad, 75008 Alger</li>
+        <li><span>📞</span> +213 6 23 45 67 89</li>
+        <li><span>✉️</span> hello@kozy.com</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h3>Liens rapides</h3>
+      <ul class="links-list">
+        <li><a href="#">Notre histoire</a></li>
+        <li><a href="#">Boutique</a></li>
+        <li><a href="#">Livraison &amp; Retours</a></li>
+        <li><a href="#">FAQ</a></li>
+        <li><a href="#">Mentions légales</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <span>© 2026 Kozy. Tous droits réservés.</span>
+    <div class="footer-bottom-links">
+      <a href="#">Politique de confidentialité</a>
+      <a href="#">CGV</a>
+    </div>
+  </div>
+</footer>
+
+  
+</body>
+</html>
